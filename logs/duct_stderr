@@ -1,0 +1,47 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:21:25,841 [    INFO] Validating 14 files
+2026-12-23 14:21:38,512 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:21:38,532 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:21:38,984 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:21:39,463 [    INFO] [1/14] Mesh_4.15.26_3simulation_0102.nwb: 5 issues
+2026-12-23 14:21:39,463 [    INFO] [2/14] Mesh_4.15.26_multisite_baselinefaprox_0085.nwb: 4 issues
+2026-12-23 14:21:39,582 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:21:39,593 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:21:39,663 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:21:39,706 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:21:39,751 [    INFO] [3/14] Gcamp8s_mea_mesh_50uA_10ms_20_hz_all_electrodes_0010.nwb: 4 issues
+2026-12-23 14:21:40,161 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:21:40,292 [    INFO] [4/14] Mesh_4.15.26_multisite_glutamate_40ulfaprox_0086.nwb: 4 issues
+2026-12-23 14:21:40,317 [    INFO] [5/14] Mesh_4.15.26_multisite_3_stim200faprox_0082.nwb: 4 issues
+2026-12-23 14:21:40,340 [    INFO] [6/14] Mesh_4.15.26_multisite_4_stim200faprox_0084.nwb: 4 issues
+2026-12-23 14:21:40,425 [    INFO] [7/14] Mesh_4.15.26_multisite_2_stim200faprox_0078.nwb: 4 issues
+2026-12-23 14:21:40,745 [    INFO] [8/14] Mesh_4.15.26_contnius_delivery_0097.nwb: 4 issues
+2026-12-23 14:21:41,609 [    INFO] [9/14] Mesh_4.15.26_3_pulsesfaprox_0092.nwb: 4 issues
+2026-12-23 14:21:47,091 [    INFO] [10/14] sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T153020_ecephys+ophys.nwb: OK
+2026-12-23 14:21:47,416 [    INFO] [11/14] sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T155933_ecephys+ophys.nwb: OK
+2026-12-23 14:21:47,586 [    INFO] [12/14] sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T160324_ecephys+ophys.nwb: OK
+2026-12-23 14:21:47,764 [    INFO] [13/14] sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T151413_ecephys+ophys.nwb: OK
+2026-12-23 14:21:48,276 [    INFO] [14/14] sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T154348_ecephys+ophys.nwb: OK
+2026-12-23 14:21:49,380 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 51
+By severity:
+  ERROR: 36
+  WARNING: 1
+  INFO: 14
+By validator:
+  dandi: 32
+  nwbinspector: 19
+By standard:
+  DANDI-LAYOUT: 32
+  N/A: 19
+2026-12-23 14:21:49,380 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.21.23Z-4147.log
+2026-12-23 14:21:50,167 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.21.50Z-9038.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

@@ -1,0 +1,63 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001850 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T151413_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T153020_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T154348_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T155933_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/sub-hCO-MEA-Fluidpocket-3/sub-hCO-MEA-Fluidpocket-3_ses-20260216T160324_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_contnius_delivery_0097.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_multisite_2_stim200faprox_0078.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Gcamp8s_mea_mesh_50uA_10ms_20_hz_all_electrodes_0010.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_multisite_3_stim200faprox_0082.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_3simulation_0102.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_3_pulsesfaprox_0092.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_multisite_4_stim200faprox_0084.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_multisite_baselinefaprox_0085.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_multisite_glutamate_40ulfaprox_0086.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_3simulation_0102.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_multisite_2_stim200faprox_0078.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_multisite_4_stim200faprox_0084.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_contnius_delivery_0097.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_multisite_3_stim200faprox_0082.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Gcamp8s_mea_mesh_50uA_10ms_20_hz_all_electrodes_0010.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_3_pulsesfaprox_0092.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_multisite_baselinefaprox_0085.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001850/Mesh_4.15.26_multisite_glutamate_40ulfaprox_0086.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 23)
+Registered 23 of 23 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001850 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001850/001850/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001850/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
